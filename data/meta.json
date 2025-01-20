@@ -1,0 +1,26 @@
+{
+  "bootstrap_version": "5.3",
+  "react_version": "current",
+  "tailwind_version": "latest",
+  "doc_version": "5.3",
+  "components": [
+    "bootstrap:components",
+    "bootstrap:content",
+    "bootstrap:customize",
+    "bootstrap:forms",
+    "bootstrap:getting-started",
+    "bootstrap:helpers",
+    "bootstrap:layout",
+    "bootstrap:utilities",
+    "react:components",
+    "react:hooks",
+    "react:interactivity",
+    "react:jsx",
+    "react:learn",
+    "tailwind:borders",
+    "tailwind:layout",
+    "tailwind:typography",
+    "tailwind:utility"
+  ],
+  "generated_at": "2025-12-08T04:10:40.147393"
+}
