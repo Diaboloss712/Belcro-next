@@ -1,0 +1,43 @@
+{
+  "timestamp": 1758562730.3411455,
+  "system_version": "current",
+  "crawling": {
+    "total_time": 29.1908221244812,
+    "sitemap_load_time": 0.38413095474243164,
+    "crawling_time": 28.80669116973877,
+    "total_pages": 109,
+    "successful_docs": 93,
+    "success_rate": 85.3211009174312,
+    "avg_doc_size": 114.02150537634408,
+    "total_sections": 8,
+    "component_docs": 24,
+    "pages_per_second": 3.2284166012685227,
+    "version": "5.3"
+  },
+  "chunking": {
+    "chunking_time": 0.0020003318786621094,
+    "original_docs": 93,
+    "total_chunks": 132,
+    "avg_chunks_per_doc": 1.4193548387096775,
+    "avg_chunk_size": 991.0530303030303,
+    "min_chunk_size": 6,
+    "max_chunk_size": 1800,
+    "chunks_per_second": 65989.04982121574
+  },
+  "embedding": {
+    "embedding_time": 16.042460918426514,
+    "total_documents": 93,
+    "total_chunks": 132,
+    "chunks_per_second": 8.228164037375564,
+    "avg_time_per_doc": 0.17249957976802702
+  },
+  "retrieval": {
+    "total_queries": 5,
+    "successful_queries": 5,
+    "success_rate": 100.0,
+    "avg_response_time": 10.361580228805542,
+    "min_response_time": 6.666362524032593,
+    "max_response_time": 15.866387128829956,
+    "queries_per_second": 0.09651037562976797
+  }
+}
