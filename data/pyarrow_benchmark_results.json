@@ -1,0 +1,62 @@
+{
+  "timestamp": 1773348077.5757542,
+  "parquet_file": "C:\\Users\\Dia\\Belcro-next\\data\\tailwind_docs.parquet",
+  "iterations": 5,
+  "pandas": {
+    "method": "pandas",
+    "iterations": 5,
+    "avg_time": 0.004190969467163086,
+    "min_time": 0.0039560794830322266,
+    "max_time": 0.005002260208129883,
+    "avg_memory_mb": 0.1575397491455078,
+    "peak_memory_mb": 0.1580047607421875,
+    "row_count": 80,
+    "column_count": 14
+  },
+  "pyarrow": {
+    "method": "pyarrow",
+    "iterations": 5,
+    "avg_time": 0.0033996105194091797,
+    "min_time": 0.003000020980834961,
+    "max_time": 0.003999471664428711,
+    "avg_memory_mb": 0.14718246459960938,
+    "peak_memory_mb": 0.14727401733398438,
+    "row_count": 80,
+    "column_count": 14
+  },
+  "pyarrow_columnar": {
+    "method": "pyarrow_columnar",
+    "iterations": 5,
+    "avg_time": 0.0025995731353759765,
+    "min_time": 0.001998424530029297,
+    "max_time": 0.0030014514923095703,
+    "avg_memory_mb": 0.024940872192382814,
+    "peak_memory_mb": 0.024965286254882812,
+    "row_count": 80,
+    "column_count": 4,
+    "columns_read": [
+      "page_content",
+      "url",
+      "section",
+      "component"
+    ]
+  },
+  "improvements": {
+    "time_reduction_percent": 18.882479434754416,
+    "memory_reduction_percent": 6.574394463667817,
+    "pandas_avg_time": 0.004190969467163086,
+    "pyarrow_avg_time": 0.0033996105194091797,
+    "pandas_avg_memory_mb": 0.1575397491455078,
+    "pyarrow_avg_memory_mb": 0.14718246459960938,
+    "speedup_factor": 1.2327792972859248
+  },
+  "columnar_improvements": {
+    "time_reduction_percent": 37.972033541545784,
+    "memory_reduction_percent": 84.16852106997659,
+    "pandas_avg_time": 0.004190969467163086,
+    "pyarrow_avg_time": 0.0025995731353759765,
+    "pandas_avg_memory_mb": 0.1575397491455078,
+    "pyarrow_avg_memory_mb": 0.024940872192382814,
+    "speedup_factor": 1.6121760184896456
+  }
+}
