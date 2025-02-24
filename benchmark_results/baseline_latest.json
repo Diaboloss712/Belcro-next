@@ -1,0 +1,210 @@
+{
+  "timestamp": "2025-11-26T18:37:54.971493",
+  "system_version": "baseline_v1.0",
+  "system_description": "Hybrid RAG (BM25 + Vector + MMR), No Reranking, No Self-RAG, No LoRA",
+  "frameworks": {
+    "bootstrap": {
+      "queries": [
+        {
+          "query": "Bootstrap으로 카드 컴포넌트 만들기",
+          "response_time": 6.440214395523071,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "부트스트랩 네비게이션 바 만들기",
+          "response_time": 4.65007209777832,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "Bootstrap 버튼 스타일 종류",
+          "response_time": 5.737095355987549,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "반응형 그리드 시스템 사용법",
+          "response_time": 4.491205453872681,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "모달 다이얼로그 만들기",
+          "response_time": 5.220135927200317,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 5,
+        "success_rate": 100.0,
+        "avg_response_time": 5.307744646072388,
+        "min_response_time": 4.491205453872681,
+        "max_response_time": 6.440214395523071,
+        "avg_docs_count": 4.0,
+        "avg_code_length": 39.0,
+        "framework_detection_accuracy": 0.0
+      }
+    },
+    "tailwind": {
+      "queries": [
+        {
+          "query": "Tailwind로 파란색 버튼 만들기",
+          "response_time": 3.8876099586486816,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "Tailwind flexbox 레이아웃",
+          "response_time": 4.636105060577393,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "Tailwind 그리드 시스템",
+          "response_time": 4.703352928161621,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "Tailwind 반응형 디자인",
+          "response_time": 4.687803268432617,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "Tailwind 카드 컴포넌트",
+          "response_time": 5.475316286087036,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 5,
+        "success_rate": 100.0,
+        "avg_response_time": 4.678037500381469,
+        "min_response_time": 3.8876099586486816,
+        "max_response_time": 5.475316286087036,
+        "avg_docs_count": 4.0,
+        "avg_code_length": 39.0,
+        "framework_detection_accuracy": 0.0
+      }
+    },
+    "react": {
+      "queries": [
+        {
+          "query": "React useState 사용법",
+          "response_time": 4.678016185760498,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "React 컴포넌트 만들기",
+          "response_time": 5.549604892730713,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "React useEffect 훅",
+          "response_time": 4.460309743881226,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "React 이벤트 핸들링",
+          "response_time": 4.482929468154907,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        },
+        {
+          "query": "React 조건부 렌더링",
+          "response_time": 5.8292906284332275,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 5,
+        "success_rate": 100.0,
+        "avg_response_time": 5.000030183792115,
+        "min_response_time": 4.460309743881226,
+        "max_response_time": 5.8292906284332275,
+        "avg_docs_count": 4.0,
+        "avg_code_length": 39.0,
+        "framework_detection_accuracy": 0.0
+      }
+    }
+  },
+  "overall_metrics": {
+    "total_queries": 15,
+    "successful_queries": 15,
+    "success_rate": 100.0,
+    "avg_response_time": 4.995270776748657,
+    "min_response_time": 3.8876099586486816,
+    "max_response_time": 6.440214395523071
+  }
+}

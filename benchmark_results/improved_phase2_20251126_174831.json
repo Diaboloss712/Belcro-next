@@ -1,0 +1,141 @@
+{
+  "timestamp": "2025-11-26T17:44:32.492148",
+  "system_version": "improved_phase2",
+  "phase": 2,
+  "phase_name": "Phase 2: Reranking + Self-RAG",
+  "improvements": {
+    "reranking": true,
+    "self_rag": true,
+    "semantic_chunking": false
+  },
+  "frameworks": {
+    "bootstrap": {
+      "queries": [
+        {
+          "query": "Bootstrap으로 카드 컴포넌트 만들기",
+          "response_time": 18.805822610855103,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "부트스트랩 네비게이션 바 만들기",
+          "response_time": 16.130013942718506,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "Bootstrap 버튼 스타일 종류",
+          "response_time": 14.796871423721313,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "반응형 그리드 시스템 사용법",
+          "response_time": 17.5534405708313,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "모달 다이얼로그 만들기",
+          "response_time": 14.916784524917603,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 0,
+        "success_rate": 0,
+        "error": "모든 쿼리 실패"
+      }
+    },
+    "tailwind": {
+      "queries": [
+        {
+          "query": "Tailwind로 파란색 버튼 만들기",
+          "response_time": 16.149510383605957,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "Tailwind flexbox 레이아웃",
+          "response_time": 16.624619483947754,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "Tailwind 그리드 시스템",
+          "response_time": 14.849513530731201,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "Tailwind 반응형 디자인",
+          "response_time": 15.962178707122803,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "Tailwind 카드 컴포넌트",
+          "response_time": 15.598752975463867,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 0,
+        "success_rate": 0,
+        "error": "모든 쿼리 실패"
+      }
+    },
+    "react": {
+      "queries": [
+        {
+          "query": "React useState 사용법",
+          "response_time": 16.1955087184906,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "React 컴포넌트 만들기",
+          "response_time": 15.579407215118408,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "React useEffect 훅",
+          "response_time": 16.60014033317566,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "React 이벤트 핸들링",
+          "response_time": 14.661131143569946,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        },
+        {
+          "query": "React 조건부 렌더링",
+          "response_time": 14.46344780921936,
+          "success": false,
+          "error": "Recursion limit of 50 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT"
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 0,
+        "success_rate": 0,
+        "error": "모든 쿼리 실패"
+      }
+    }
+  },
+  "overall_metrics": {
+    "total_queries": 15,
+    "successful_queries": 0,
+    "success_rate": 0.0,
+    "avg_response_time": 0,
+    "min_response_time": 0,
+    "max_response_time": 0
+  }
+}

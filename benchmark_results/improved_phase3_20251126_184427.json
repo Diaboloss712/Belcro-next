@@ -1,0 +1,291 @@
+{
+  "timestamp": "2025-11-26T18:43:13.589537",
+  "system_version": "improved_phase3",
+  "phase": 3,
+  "phase_name": "Phase 3: Reranking + Self-RAG + Semantic Chunking",
+  "improvements": {
+    "reranking": true,
+    "self_rag": true,
+    "semantic_chunking": true
+  },
+  "frameworks": {
+    "bootstrap": {
+      "queries": [
+        {
+          "query": "Bootstrap으로 카드 컴포넌트 만들기",
+          "response_time": 5.345916509628296,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "부트스트랩 네비게이션 바 만들기",
+          "response_time": 4.946636438369751,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "Bootstrap 버튼 스타일 종류",
+          "response_time": 4.6571044921875,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "반응형 그리드 시스템 사용법",
+          "response_time": 4.796020030975342,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "모달 다이얼로그 만들기",
+          "response_time": 4.6763916015625,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 5,
+        "success_rate": 100.0,
+        "avg_response_time": 4.884413814544677,
+        "min_response_time": 4.6571044921875,
+        "max_response_time": 5.345916509628296,
+        "avg_docs_count": 4.0,
+        "avg_code_length": 39.0,
+        "framework_detection_accuracy": 0.0
+      }
+    },
+    "tailwind": {
+      "queries": [
+        {
+          "query": "Tailwind로 파란색 버튼 만들기",
+          "response_time": 4.719696998596191,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "Tailwind flexbox 레이아웃",
+          "response_time": 4.960661172866821,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "Tailwind 그리드 시스템",
+          "response_time": 4.822793006896973,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "Tailwind 반응형 디자인",
+          "response_time": 5.5990149974823,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "Tailwind 카드 컴포넌트",
+          "response_time": 5.475872278213501,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 5,
+        "success_rate": 100.0,
+        "avg_response_time": 5.115607690811157,
+        "min_response_time": 4.719696998596191,
+        "max_response_time": 5.5990149974823,
+        "avg_docs_count": 4.0,
+        "avg_code_length": 39.0,
+        "framework_detection_accuracy": 0.0
+      }
+    },
+    "react": {
+      "queries": [
+        {
+          "query": "React useState 사용법",
+          "response_time": 5.529773712158203,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "React 컴포넌트 만들기",
+          "response_time": 4.283560514450073,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "React useEffect 훅",
+          "response_time": 4.6168224811553955,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "React 이벤트 핸들링",
+          "response_time": 4.600133180618286,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        },
+        {
+          "query": "React 조건부 렌더링",
+          "response_time": 5.2455737590789795,
+          "success": true,
+          "detected_framework": "unknown",
+          "rag_docs_count": 4,
+          "code_length": 39,
+          "messages_count": 6,
+          "improvements_applied": {
+            "reranking": true,
+            "self_rag": true,
+            "semantic_chunking": true
+          },
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total_queries": 5,
+        "successful_queries": 5,
+        "success_rate": 100.0,
+        "avg_response_time": 4.855172729492187,
+        "min_response_time": 4.283560514450073,
+        "max_response_time": 5.529773712158203,
+        "avg_docs_count": 4.0,
+        "avg_code_length": 39.0,
+        "framework_detection_accuracy": 0.0
+      }
+    }
+  },
+  "overall_metrics": {
+    "total_queries": 15,
+    "successful_queries": 15,
+    "success_rate": 100.0,
+    "avg_response_time": 4.951731411616008,
+    "min_response_time": 4.283560514450073,
+    "max_response_time": 5.5990149974823
+  }
+}
